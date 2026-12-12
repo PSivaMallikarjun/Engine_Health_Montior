@@ -1,3 +1,6 @@
+<img width="1530" height="998" alt="image" src="https://github.com/user-attachments/assets/09d37c34-63a7-4f30-b519-107a63e1c38d" />
+
+
 # Engine Health Monitor
 
 Live vehicle health readings, plain-language diagnosis of what is wrong, what to do right now, and the nearest repair shops. It is built to help a driver decide whether it is safe to keep driving and where to go, not to replace a mechanic.
